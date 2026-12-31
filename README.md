@@ -1,0 +1,36 @@
+# Repository Stub
+
+by Morgan Aldridge <morgant@makkintosshu.com>
+
+## OVERVIEW
+
+This project is a repository stub for use as a template for files and
+directory structures when creating new projects.
+
+## FEATURES
+
+* This `README.md` file
+* A [`CHANGELOG.md`](CHANGELOG.md) file
+* A [`LICENSE`](LICENSE) file
+
+## USAGE EXAMPLES
+
+_TBD_
+
+## BUT, WHY?
+
+I often find myself checking one or more of my other projects' repositories
+to see "how I did it", but that becomes cumbersome.
+
+Since I occasionally add new files, policies, or change formatting, it can be
+especially frustating to track down which of my projects is the best example
+of my current "best practice" preferences. I hope it will also be a good
+reference point when retroactively updating existing project repositories.
+
+## CHANGE LOG
+
+See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
+
+## LICENSE
+
+Released under the [MIT license](LICENSE).
