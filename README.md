@@ -4,8 +4,9 @@ by Morgan Aldridge <morgant@makkintosshu.com>
 
 ## OVERVIEW
 
-This project is a repository stub for use as a template for files and
-directory structures when creating new projects.
+This project is a repository [stub](https://en.wikipedia.org/wiki/Stub#Computing_and_electronics)
+for use as a template for common files and directory structures when creating
+new projects.
 
 ## FEATURES
 
