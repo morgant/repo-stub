@@ -12,7 +12,7 @@ new projects.
 
 * This `README.md` file
 * A [`CHANGELOG.md`](CHANGELOG.md) file
-* [`AI_POLICY.MD`](AI_POLICY.md) and [`AGENTS.md`](AGENTS.md) files (No-AI)
+* No-AI [`AI_POLICY.md`](AI_POLICY.md) and [`AGENTS.md`](AGENTS.md) files
 * A [`LICENSE`](LICENSE) file
 
 ## INSTALLATION
