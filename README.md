@@ -11,6 +11,7 @@ new projects.
 ## FEATURES
 
 * This `README.md` file
+* A [`.gitignore`](.gitignore) file
 * A [`CHANGELOG.md`](CHANGELOG.md) file
 * No-AI [`AI_POLICY.md`](AI_POLICY.md) and [`AGENTS.md`](AGENTS.md) files
 * A [`LICENSE`](LICENSE) file
