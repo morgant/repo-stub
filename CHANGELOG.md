@@ -14,8 +14,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     v1.0.0](https://ai-policy.dev/policies/ai-disallowed/1.0.0/))
 * `CHANGELOG.md` (this file)
 * [`CONTRIBUTING.md`](CONTRIBUTING.md) stub
-* [`LICENSE`] (MIT)
-* [`README.md`] stub
+* [`LICENSE`](LICENSE) (MIT)
+* [`README.md`](README.md) stub
 
 [unreleased]: https://github.com/morgant/repo_stub/compare/0.1...main
 [0.1.0]: https://github.com/morgant/repo_stub/releases/tag/0.1
