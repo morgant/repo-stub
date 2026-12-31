@@ -12,7 +12,15 @@ tracker](https://github.com/morgant/repo-stub/issues).
 
 You will need the following to contribute:
 
-* A [GitHub](http://github.com) account for submitting pull requests
+- A [GitHub](http://github.com) account for creating issues and submitting
+  pull requests
+
+## Before You Start
+
+1. Read our [AI and LLM Contribution Policy](AI_POLICY.md) (we do not accept
+   AI-generated contributions)
+2. Open an issue to report any bug or discuss bigger changes prior to
+   submitting a pull request
 
 ## Making Changes
 
