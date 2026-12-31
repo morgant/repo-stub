@@ -31,6 +31,11 @@ reference point when retroactively updating existing project repositories.
 
 See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
 
+## CONTRIBUTING
+
+Contributions are welcome and appreciated. Please read and follow the
+[CONTRIBUTING](CONTRIBUTING.md) guidelines.
+
 ## LICENSE
 
 Released under the [MIT license](LICENSE).

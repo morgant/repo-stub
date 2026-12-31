@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 * `CHANGELOG.md` (this file)
+* [CONTRIBUTING.md](CONTRIBUTING.md) stub
 * [LICENSE] (MIT)
 * [README.md] stub
 
