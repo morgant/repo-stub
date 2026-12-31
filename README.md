@@ -13,6 +13,14 @@ directory structures when creating new projects.
 * A [`CHANGELOG.md`](CHANGELOG.md) file
 * A [`LICENSE`](LICENSE) file
 
+## INSTALLATION
+
+_N/A_
+
+## CONFIGURATION
+
+_N/A_
+
 ## USAGE EXAMPLES
 
 _TBD_
