@@ -37,6 +37,14 @@ especially frustating to track down which of my projects is the best example
 of my current "best practice" preferences. I hope it will also be a good
 reference point when retroactively updating existing project repositories.
 
+## FURTHER READING
+
+- [Semantic Versioning](https://semver.org/)
+- [Keep a Changelog](https://keepachangelog.com/)
+- [Wikipedia: Contributing guidelines](https://en.wikipedia.org/wiki/Contributing_guidelines)
+- [AI Contribution Policies](https://ai-policy.dev/)
+- [AGENTS.md](https://agents.md/)
+
 ## CHANGE LOG
 
 See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
@@ -45,6 +53,10 @@ See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
 
 Contributions are welcome and appreciated. Please read and follow the
 [CONTRIBUTING](CONTRIBUTING.md) guidelines.
+
+## THANKS
+
+A shout out to all the giants upon whose shoulders I have trod!
 
 ## LICENSE
 
